@@ -2,6 +2,10 @@
 design-brief-workspace/
 *-workspace/
 
+# 公開しない自分用スキル（このマシンの前提を含む・pstack を写したもの。リモートなし）
+blast-radius/
+benchmark-checklist/
+
 # ローカルAI設定（公開リポジトリのため非追跡）
 CLAUDE.md
 .claude/rules/
