@@ -9,3 +9,4 @@ benchmark-checklist/
 # ローカルAI設定（公開リポジトリのため非追跡）
 CLAUDE.md
 .claude/rules/
+AGENTS.md
