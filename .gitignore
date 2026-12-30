@@ -8,6 +8,7 @@ benchmark-checklist/
 
 # 公開しない自分用スキル（ローカル専用・リモートなし）
 mutation-test/
+x-share/
 
 # ローカルAI設定（公開リポジトリのため非追跡）
 CLAUDE.md
