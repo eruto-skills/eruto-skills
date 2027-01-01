@@ -64,3 +64,6 @@
 [submodule "qiita-draft"]
 	path = qiita-draft
 	url = https://github.com/eruto-skills/qiita-draft.git
+[submodule "muse-chat"]
+	path = muse-chat
+	url = https://github.com/eruto-skills/muse-chat.git
